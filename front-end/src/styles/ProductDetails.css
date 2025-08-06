@@ -1,0 +1,122 @@
+.detail-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background: #f4f7fa;
+  min-height: 100vh;
+}
+
+.detail-card {
+  display: flex;
+  flex-direction: row;
+  width: 900px;
+  height: 750px;
+  background: #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  overflow: hidden;
+  padding: 15px;
+}
+
+/* Image Left */
+.detail-image {   
+   width: 50%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 100px;
+}
+
+/* Content Right */
+.detail-info {
+  width: 50%;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  overflow-y: auto;
+}
+
+.detail-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin-top: 0.1rem;
+}
+
+.label {
+  font-weight: 600;
+  color: #555;
+}
+
+.price-line {
+  font-size: 1.2rem;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #888;
+  margin-left: 8px;
+}
+
+.button-group {
+  margin-top: auto;
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-add,
+.btn-back {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-add {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn-add:hover {
+  background-color: #218838;
+}
+
+.btn-back {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-back:hover {
+  background-color: #c82333;
+}
+
+.loading-text {
+  font-size: 1.5rem;
+  text-align: center;
+  padding: 3rem;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .detail-card {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .detail-image,
+  .detail-info {
+    width: 100%;
+    height: auto;
+  }
+
+  .detail-image {
+    border-right: none;
+    border-bottom: 1px solid #eee;
+    max-height: 300px;
+  }
+}

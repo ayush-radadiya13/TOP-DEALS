@@ -1,0 +1,110 @@
+/* Login Page Container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fefae0, #faedcd); /* Same as Register */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Login Form Box */
+.login-form {
+  background: #ffffff;
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 450px;
+  transition: 0.3s ease-in-out;
+}
+
+.login-form:hover {
+  transform: scale(1.02);
+}
+
+/* Heading */
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #232f3e;
+  font-size: 24px;
+}
+
+/* Inputs */
+.input-box {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 0.9rem;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+  background-color: white;
+  color: #333;
+}
+
+.input-box input:focus {
+  border-color: #ff9900;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255, 153, 0, 0.2);
+}
+
+.input-box label {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #aaa;
+  pointer-events: none;
+  transition: 0.3s;
+  background: white;
+  padding: 0 4px;
+}
+
+.input-box input:focus + label,
+.input-box input:valid + label {
+  top: -8px;
+  font-size: 12px;
+  color: #ff9900;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 0.9rem;
+  background-color: #ff9900;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  background-color: #e68a00;
+}
+
+/* Optional: Link section */
+.login-link {
+  margin-top: 1.2rem;
+  text-align: center;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #007185;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}

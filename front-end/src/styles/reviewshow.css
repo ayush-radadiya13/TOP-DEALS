@@ -1,0 +1,75 @@
+.product-wise-reviews-container {
+    padding: 20px;
+}
+
+.product-review-section {
+    margin-bottom: 40px;
+    border: 2px solid #ddd;
+    padding: 16px;
+    border-radius: 18px;
+   background: linear-gradient(to right, #ffffff, #cfd5dd);
+}
+
+.product-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.product-thumb {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.reviews-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.reviews-table th,
+.reviews-table td {
+    border: 1px solid #2e4044;
+    padding: 10px;
+    text-align: center;
+}
+
+.reviews-table th {
+    background-color: #93addd;
+}
+
+
+.product-name-and-count {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.review-meta {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #000000;
+    background: linear-gradient(to right, #d6a2a2, #9fb9db);
+    padding: 6px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.delete-btn {
+  background-color: #e63946;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-top: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.delete-btn:hover {
+  background-color: #c82333;
+}
+

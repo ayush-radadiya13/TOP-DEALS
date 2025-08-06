@@ -1,0 +1,141 @@
+.shipment-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.shipment-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.shipment-container p {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #333;
+}
+
+.shipment-status-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  position: relative;
+  padding: 0 10px;
+}
+
+.shipment-status-bar::before {
+  content: '';
+  position: absolute;
+  top: 22px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: #ddd;
+  z-index: 0;
+}
+
+.step {
+  z-index: 1;
+  position: relative;
+  text-align: center;
+  flex: 1;
+  font-size: 14px;
+  color: #777;
+}
+
+.step::before {
+  content: '';
+  display: block;
+  margin: 0 auto 8px;
+  width: 20px;
+  height: 20px;
+  background-color: #ddd;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+}
+
+.step.completed::before {
+  background-color: #27ae60;
+  border-color: #27ae60;
+}
+
+.step.completed {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.shipment-status-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.step {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  position: relative;
+  background-color: #e0e0e0;
+  color: #555;
+  border-radius: 8px;
+  margin: 0 5px;
+}
+
+.step.completed {
+  background: linear-gradient(to right, #75045db7, #2985c2);
+  color: white;
+}
+
+.step::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: -5px;
+  width: 10px;
+  height: 10px;
+  background-color: inherit;
+  transform: translateY(-50%) rotate(45deg);
+  z-index: 1;
+}
+
+.step:last-child::after {
+  display: none;
+}
+
+.shipment-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.shipment-modal {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
